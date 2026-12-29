@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" role="img" aria-label="Maison enneigée avec une thermopompe extérieure / Snowy house with an outdoor heat pump">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb4d8"/><stop offset="1" stop-color="#d6ebf7"/></linearGradient>
+<linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfeef8"/></linearGradient>
+<linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ff9a4d"/></linearGradient>
+<linearGradient id="unit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f7fa"/><stop offset="1" stop-color="#c9d5df"/></linearGradient>
+<clipPath id="r"><rect width="640" height="500" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="640" height="500" fill="url(#sky)"/>
+<circle cx="520" cy="92" r="40" fill="#fff6dd" opacity=".9"/>
+<path d="M0 300 Q120 240 250 280 T520 260 T640 270 V500 H0Z" fill="#b7d6ea"/>
+<path d="M0 330 Q160 290 320 320 T640 300 V500 H0Z" fill="#cfe4f2"/>
+<g fill="#2f5d4e"><path d="M70 330 l26 -80 l26 80z"/><path d="M58 352 l38 -70 l38 70z"/><path d="M560 318 l22 -66 l22 66z"/><path d="M548 338 l34 -60 l34 60z"/></g>
+<g fill="#fff"><path d="M84 292 l12 -38 l12 38 q-12 -6 -24 0z"/><path d="M572 282 l10 -30 l10 30 q-10 -5 -20 0z"/></g>
+<ellipse cx="330" cy="430" rx="260" ry="26" fill="#9fc3da" opacity=".5"/>
+<rect x="190" y="240" width="250" height="180" fill="#b8402c"/>
+<rect x="190" y="240" width="40" height="180" fill="#9c3424"/>
+<g stroke="#a33a28" stroke-width="2" opacity=".6"><path d="M230 262H440M230 284H440M230 306H440M230 328H440M230 350H440M230 372H440M230 394H440"/></g>
+<path d="M170 250 L315 150 L460 250 Z" fill="#3a4b5c"/>
+<path d="M162 254 L315 146 L468 254 L452 262 L315 166 L178 262Z" fill="#fff"/>
+<path d="M170 250 L315 150 L315 166 L186 256Z" fill="#eaf3f9"/>
+<rect x="378" y="168" width="26" height="52" fill="#7a3b2c"/><rect x="374" y="160" width="34" height="12" fill="#fff"/>
+<rect x="246" y="280" width="60" height="56" rx="4" fill="url(#win)"/><rect x="246" y="280" width="60" height="56" rx="4" fill="none" stroke="#fff" stroke-width="6"/><path d="M276 280V336M246 308H306" stroke="#fff" stroke-width="4"/>
+<rect x="346" y="280" width="60" height="56" rx="4" fill="url(#win)"/><rect x="346" y="280" width="60" height="56" rx="4" fill="none" stroke="#fff" stroke-width="6"/><path d="M376 280V336M346 308H406" stroke="#fff" stroke-width="4"/>
+<rect x="290" y="356" width="46" height="64" rx="3" fill="#2d3a47"/><circle cx="328" cy="390" r="3" fill="#ffd27a"/>
+<path d="M150 420 Q330 396 520 420 L640 440 V500 H0 V440Z" fill="url(#snow)"/>
+<rect x="458" y="350" width="118" height="80" rx="8" fill="url(#unit)"/>
+<rect x="458" y="350" width="118" height="80" rx="8" fill="none" stroke="#8ea2b3" stroke-width="2"/>
+<circle cx="500" cy="390" r="28" fill="#dfe7ee" stroke="#8ea2b3" stroke-width="3"/>
+<g stroke="#8ea2b3" stroke-width="2"><path d="M472 390H528M500 362V418M480 370L520 410M520 370L480 410"/></g>
+<circle cx="500" cy="390" r="6" fill="#5f7486"/>
+<g fill="#a7b7c4"><rect x="540" y="366" width="26" height="4" rx="2"/><rect x="540" y="376" width="26" height="4" rx="2"/><rect x="540" y="386" width="26" height="4" rx="2"/></g>
+<rect x="452" y="344" width="130" height="10" rx="5" fill="#fff"/>
+<path d="M466 430v10M568 430v10" stroke="#5f7486" stroke-width="6" stroke-linecap="round"/>
+<path d="M440 372 C452 372 452 362 458 362" stroke="#5f7486" stroke-width="5" fill="none"/>
+<g fill="none" stroke="#ff8a5c" stroke-width="4" stroke-linecap="round" opacity=".85"><path d="M316 268 q8 -10 0 -20 q-8 -10 0 -20"/><path d="M276 268 q8 -10 0 -20"/><path d="M376 268 q8 -10 0 -20"/></g>
+<g fill="#fff"><circle cx="40" cy="60" r="4"/><circle cx="140" cy="110" r="3"/><circle cx="230" cy="50" r="4"/><circle cx="430" cy="70" r="3"/><circle cx="610" cy="160" r="4"/><circle cx="90" cy="200" r="3"/><circle cx="600" cy="40" r="3"/><circle cx="330" cy="100" r="3"/><circle cx="480" cy="200" r="3"/></g>
+</g>
+</svg>
