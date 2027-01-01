@@ -49,3 +49,8 @@ Static bilingual (French / English) affiliate site served at https://www.premier
 ## Video series « Démarrer au Québec » (Léa, fictional example) — Nov 21 2026
 - Ep1 IMzdiRwDDRg, Ep2 UsAV__SPIQQ, Ep3 aOnhkUOaqHA, Ep4 KiUPRsnjato (public). Earlier versions IbpSrc9yuU4, Bcrxxq2Z2FY, 2-hiargWqsw, gJutB3Nl4r4 set to Unlisted (not deleted).
 - Animated renderer: /home/claude/vid/build2.py (per-frame Chrome render, reveals synced to narration, count-ups, speech bubbles, confetti, soft SFX). Scripts: /home/claude/vid/story/ep1-4.py. Upload encode: enc.sh (fits the 3.8 MB browser upload limit).
+
+## Structured data dates (Jan 2027)
+- Every `VideoObject` needs `uploadDate` as a full ISO 8601 date and time with a time zone offset, for example `"uploadDate": "2026-11-20T23:52:38-05:00"` (Montréal time is -05:00 in winter, -04:00 in summer). A date alone (`"2026-11-21"`) makes Search Console report a missing time zone and an invalid date-time.
+- Use the video's real publish time from YouTube Studio when you have it. The four Léa episodes use the time they were embedded on the site (2026-11-21 04:52 UTC), just after they went public.
+- `datePublished` / `dateModified` on Article can stay as a date alone, but the same full format with an offset is preferred on new pages.
